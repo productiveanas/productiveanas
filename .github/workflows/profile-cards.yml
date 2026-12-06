@@ -22,17 +22,17 @@ jobs:
           BRANCH_NAME: "main"
           TIME_ZONE: "Africa/Lagos"
           THEME: "github_dark"
-          ANIMATION: "load"
+          ANIMATION: ""
           AUTO_PUSH: false
 
       - name: Fallback for cards needing read:user scope & push all 5 SVGs
         run: |
           mkdir -p profile-summary-card-output/github_dark
           if [ ! -s profile-summary-card-output/github_dark/0-profile-details.svg ]; then
-            curl -fsSL "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=${{ github.repository_owner }}&theme=github_dark&animation=load" -o profile-summary-card-output/github_dark/0-profile-details.svg
+            curl -fsSL "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=${{ github.repository_owner }}&theme=github_dark" -o profile-summary-card-output/github_dark/0-profile-details.svg
           fi
           if [ ! -s profile-summary-card-output/github_dark/3-stats.svg ]; then
-            curl -fsSL "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=${{ github.repository_owner }}&theme=github_dark&animation=load" -o profile-summary-card-output/github_dark/3-stats.svg
+            curl -fsSL "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=${{ github.repository_owner }}&theme=github_dark" -o profile-summary-card-output/github_dark/3-stats.svg
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

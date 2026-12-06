@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#09291b"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#00ff41" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="90" rx="12" fill="url(#fbg)"/>
+  <path d="M0,45 Q300,10 600,45 T1200,45 L1200,90 L0,90 Z" fill="#00ff41" fill-opacity="0.08"/>
+  <path d="M0,45 Q300,10 600,45 T1200,45" fill="none" stroke="url(#waveGrad)" stroke-width="2"/>
+  <text x="600" y="72" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">redlineseal.com  ·  redlineseal.org  ·  admin@redlineseal.com</text>
+</svg>

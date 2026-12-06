@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3020,100:00ff41&height=150&section=header&text=Anas%20(%40productiveanas)&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Founder%20%26%20Full-Stack%20/%20Applied%20AI%20Systems%20Engineer&descColor=00ff41&descAlignY=62" width="100%" alt="Header Banner"/>
+<img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/header-banner.svg" width="100%" alt="Anas (@productiveanas)"/>
 
 <br/>
 
@@ -307,4 +307,4 @@ _Thanks for visiting! Star any public repository you find useful or reach out at
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:0a3020,100:0d1117&height=120&section=footer"/>
+<img width="100%" src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/footer-banner.svg" alt="Footer Banner"/>
