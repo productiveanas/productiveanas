@@ -13,11 +13,11 @@
 
 <!-- Status Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=productiveanas&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS&labelColor=0d1117" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/productiveanas?label=Followers&style=for-the-badge&color=00ff41&labelColor=0d1117" alt="Followers"/>
-  <a href="https://redlineseal.com"><img src="https://img.shields.io/badge/RedlineSeal-LIVE-00ff41?style=for-the-badge&logo=vercel&logoColor=00ff41&labelColor=0d1117" alt="RedlineSeal Live"/></a>
-  <a href="https://redlineseal.org"><img src="https://img.shields.io/badge/RedlineSeal.org-Institutions-00ff41?style=for-the-badge&labelColor=0d1117" alt="RedlineSeal.org"/></a>
-  <img src="https://img.shields.io/badge/Location-Lagos%2C%20Nigeria%20%F0%9F%87%B3%F0%9F%87%AC-00ff41?style=for-the-badge&labelColor=0d1117" alt="Location"/>
+  <img src="https://komarev.com/ghpvc/?username=productiveanas&style=for-the-badge&color=15803d&label=PROFILE+VIEWS&labelColor=0d1117" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/productiveanas?label=Followers&style=for-the-badge&color=15803d&labelColor=0d1117" alt="Followers"/>
+  <a href="https://redlineseal.com"><img src="https://img.shields.io/badge/RedlineSeal-LIVE-15803d?style=for-the-badge&logo=vercel&logoColor=00ff41&labelColor=0d1117" alt="RedlineSeal Live"/></a>
+  <a href="https://redlineseal.org"><img src="https://img.shields.io/badge/RedlineSeal.org-Institutions-15803d?style=for-the-badge&labelColor=0d1117" alt="RedlineSeal.org"/></a>
+  <img src="https://img.shields.io/badge/Location-Lagos%2C%20Nigeria%20%F0%9F%87%B3%F0%9F%87%AC-15803d?style=for-the-badge&labelColor=0d1117" alt="Location"/>
 </p>
 
 </div>
@@ -134,9 +134,9 @@
 
 <br/>
 
-<a href="https://redlineseal.com"><img src="https://img.shields.io/badge/Individual_Portal-redlineseal.com-00ff41?style=for-the-badge&labelColor=0d1117"/></a>
-<a href="https://redlineseal.org"><img src="https://img.shields.io/badge/Institutions_Portal-redlineseal.org-00ff41?style=for-the-badge&labelColor=0d1117"/></a>
-<a href="https://api.redlineseal.com/mcp"><img src="https://img.shields.io/badge/Remote_MCP-api.redlineseal.com/mcp-00ff41?style=for-the-badge&labelColor=0d1117"/></a>
+<a href="https://redlineseal.com"><img src="https://img.shields.io/badge/Individual_Portal-redlineseal.com-15803d?style=for-the-badge&labelColor=0d1117"/></a>
+<a href="https://redlineseal.org"><img src="https://img.shields.io/badge/Institutions_Portal-redlineseal.org-15803d?style=for-the-badge&labelColor=0d1117"/></a>
+<a href="https://api.redlineseal.com/mcp"><img src="https://img.shields.io/badge/Remote_MCP-api.redlineseal.com/mcp-15803d?style=for-the-badge&labelColor=0d1117"/></a>
 
 <br/><br/>
 
@@ -286,10 +286,10 @@ class Engineer:
 
 <div align="center">
 
-<a href="https://redlineseal.com"><img src="https://img.shields.io/badge/🌐_Platform-redlineseal.com-00ff41?style=for-the-badge&labelColor=0d1117" alt="RedlineSeal"/></a>
-<a href="https://redlineseal.org"><img src="https://img.shields.io/badge/🏛️_Orgs-redlineseal.org-00ff41?style=for-the-badge&labelColor=0d1117" alt="RedlineSeal.org"/></a>
-<a href="mailto:admin@redlineseal.com"><img src="https://img.shields.io/badge/Email-admin%40redlineseal.com-00ff41?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=0d1117" alt="Email"/></a>
-<a href="https://redlineseal.com/developers"><img src="https://img.shields.io/badge/Docs-MCP_%26_API-00ff41?style=for-the-badge&logo=openapiinitiative&logoColor=00ff41&labelColor=0d1117" alt="MCP API"/></a>
+<a href="https://redlineseal.com"><img src="https://img.shields.io/badge/🌐_Platform-redlineseal.com-15803d?style=for-the-badge&labelColor=0d1117" alt="RedlineSeal"/></a>
+<a href="https://redlineseal.org"><img src="https://img.shields.io/badge/🏛️_Orgs-redlineseal.org-15803d?style=for-the-badge&labelColor=0d1117" alt="RedlineSeal.org"/></a>
+<a href="mailto:admin@redlineseal.com"><img src="https://img.shields.io/badge/Email-admin%40redlineseal.com-15803d?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=0d1117" alt="Email"/></a>
+<a href="https://redlineseal.com/developers"><img src="https://img.shields.io/badge/Docs-MCP_%26_API-15803d?style=for-the-badge&logo=openapiinitiative&logoColor=00ff41&labelColor=0d1117" alt="MCP API"/></a>
 
 </div>
 
