@@ -1,0 +1,45 @@
+name: Auto-Sync Profile README
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Update auto-activity block in README.md
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node -e "
+          const fs = require('fs');
+          (async () => {
+            const res = await fetch('https://api.github.com/users/productiveanas/repos?per_page=100&sort=updated', {
+              headers: { 'User-Agent': 'productiveanas-readme-sync', Authorization: 'Bearer ' + process.env.GH_TOKEN }
+            });
+            const repos = await res.json();
+            if (!Array.isArray(repos)) return;
+            const pub = repos.filter(r => !r.fork && r.name !== 'productiveanas').slice(0, 6);
+            const list = pub.map(r => '[\`' + r.name + '\`](' + r.html_url + ')').join(' · ');
+            const date = new Date().toISOString().slice(0, 10);
+            const block = '<!-- AUTO-ACTIVITY:START -->\n<sub>🔄 Auto-synced public repositories (' + date + '): ' + (list || 'none') + ' · Full portfolio: [anas.redlineseal.com](https://anas.redlineseal.com)</sub>\n<!-- AUTO-ACTIVITY:END -->';
+            const md = fs.readFileSync('README.md', 'utf8');
+            const updated = md.replace(/<!-- AUTO-ACTIVITY:START -->[\s\S]*?<!-- AUTO-ACTIVITY:END -->/, block);
+            if (updated !== md) fs.writeFileSync('README.md', updated, 'utf8');
+          })();
+          "
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "chore: auto-sync profile README repositories" && git push)

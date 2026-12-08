@@ -15,6 +15,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=productiveanas&style=for-the-badge&color=15803d&label=PROFILE+VIEWS&labelColor=0d1117" alt="Profile Views"/>
   <img src="https://img.shields.io/github/followers/productiveanas?label=Followers&style=for-the-badge&color=15803d&labelColor=0d1117" alt="Followers"/>
+  <a href="https://anas.redlineseal.com"><img src="https://img.shields.io/badge/Portfolio-anas.redlineseal.com-4f46e5?style=for-the-badge&labelColor=0d1117" alt="Portfolio"/></a>
   <a href="https://redlineseal.com"><img src="https://img.shields.io/badge/RedlineSeal-LIVE-15803d?style=for-the-badge&logo=vercel&logoColor=00ff41&labelColor=0d1117" alt="RedlineSeal Live"/></a>
   <a href="https://redlineseal.org"><img src="https://img.shields.io/badge/RedlineSeal.org-Institutions-15803d?style=for-the-badge&labelColor=0d1117" alt="RedlineSeal.org"/></a>
   <img src="https://img.shields.io/badge/Location-Lagos%2C%20Nigeria%20%F0%9F%87%B3%F0%9F%87%AC-15803d?style=for-the-badge&labelColor=0d1117" alt="Location"/>
@@ -43,6 +44,7 @@
   ],
   "languages": ["TypeScript", "JavaScript", "Python", "Go", "PL/pgSQL"],
   "currently_building": "RedlineSeal (redlineseal.com & redlineseal.org)",
+  "portfolio": "https://anas.redlineseal.com",
   "contact": "admin@redlineseal.com",
   "status": "🟢 Building & Shipping"
 }
@@ -157,11 +159,16 @@
 
 |     | Project / Repository | Overview | Primary Stack | Visibility |
 | :-: | :--- | :--- | :--- | :---: |
-| 🛡️ | [**RedlineSeal Platform**](https://redlineseal.com) | Verified global opportunities, RS-Hub, Cloud LaTeX Research Lab & MCP Agent API | `React 19` `Node.js` `AWS` `Supabase` | 🔒 Production |
-| 🚑 | [**MedRoute**](https://github.com/productiveanas/MedRoute-Prototype) | Emergency Dispatch, Clinical Triage Cockpit & Real-Time GPS Routing | `Go` `TypeScript` `React` `Leaflet` `Python` | 🌐 Prototype Public |
-| 🌐 | [**Network-Aware E-Learning**](https://github.com/productiveanas/network--aware-elearning) | Adaptive LMS that dynamically scales content delivery across slow & fast networks | `React 18` `Tailwind` `Express` `Firebase` | 🌐 Public |
-| 🎓 | **Institutional AI AutoGrader** | Automated assessment & institutional grading platform for federal universities | `Python` `TypeScript` `JavaScript` `Docker` | 🔒 Private |
-| 📱 | **Redline Mobile Companion** | Cross-platform intelligence & research companion app | `Expo` `React Native` `Vertex AI` | 🔒 Private |
+| 🛡️ | [**RedlineSeal Ecosystem**](https://redlineseal.com) | 1,415+ live ATS boards, Ghost-Job Radar, Word/Cloud LaTeX Research Lab, 45 RLS tables & Streamable HTTP MCP API | `React 19` `Node.js` `AWS Lambda` `PostgreSQL` | 🔒 Production |
+| 🎓 | **University AI Grading & Academic Portal** | 3-role institutional AI script grader, proctored CBT w/ offline autosave & matric-number Result Checking Portal | `React` `Expo 54` `Cloud Run` `Cloud Tasks` `Firebase` | 🔒 Private |
+| 🚑 | [**MedRoute Sovereign Dispatch**](https://github.com/productiveanas/MedRoute-Prototype) | Polyglot Go + Python FastAPI multilingual ATLS voice triage, 36-state + FCT registry, OpenMRS feeds & Leaflet GPS | `Go` `Python FastAPI` `TypeScript` `React` `Leaflet` | 🌐 Prototype Public |
+| 🤖 | **Autonomous AI COO & Executive Ops Bot** | Mobile-first Telegram AI Chief of Staff w/ voice intake, 10 operational modules, media/video pipelines & 9 test suites | `Python` `Telegram` `Cloud Run` `Docker` `Buffer` | 🔒 Private |
+| 📱 | **Redline Intelligence Terminal** | Cross-platform Expo SDK 54 workstation: 130+ RSS/GDELT streams, 12 Knowledge Desks & dual-workspace publishing | `React Native 0.81` `Expo 54` `Node.js` `GraphQL` | 🔒 Private |
+| 🌐 | [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network--aware-elearning) | Full 3-role university LMS dynamically adapting video/image payloads & Service Worker caches to live network speed | `React` `Tailwind` `Express` `Firebase` `SW` | 🌐 Public |
+
+<!-- AUTO-ACTIVITY:START -->
+<sub>🔄 Auto-synced public repositories: `network--aware-elearning` · `MedRoute-Prototype` · `productiveanas` — powered by `.github/workflows/sync-readme.yml`</sub>
+<!-- AUTO-ACTIVITY:END -->
 
 </div>
 
