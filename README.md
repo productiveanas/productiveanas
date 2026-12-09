@@ -167,7 +167,7 @@
 | 🌐 | [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network--aware-elearning) | Full 3-role university LMS dynamically adapting video/image payloads & Service Worker caches to live network speed | `React` `Tailwind` `Express` `Firebase` `SW` | 🌐 Public |
 
 <!-- AUTO-ACTIVITY:START -->
-<sub>🔄 Auto-synced public repositories: `network--aware-elearning` · `MedRoute-Prototype` · `productiveanas` — powered by `.github/workflows/sync-readme.yml`</sub>
+<sub>🔄 Auto-synced public repositories (2026-12-09): [`network--aware-elearning`](https://github.com/productiveanas/network--aware-elearning) · [`MedRoute-Prototype`](https://github.com/productiveanas/MedRoute-Prototype) · Full portfolio: [anas.redlineseal.com](https://anas.redlineseal.com)</sub>
 <!-- AUTO-ACTIVITY:END -->
 
 </div>
