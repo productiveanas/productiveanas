@@ -54,7 +54,7 @@
   <img src="https://anas.redlineseal.com/portfolio/previews/blueink-desktop.png" width="100%" alt="BlueInk Local Personal Cloud"/>
 </a>
 <br/><br/>
-<strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>Alpha · In Testing</code><br/>
+<strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>v0.2 Beta · Windows App</code><br/>
 <sub>Access your PC files, send files from your phone, and share your clipboard over Wi-Fi with no cloud storage fees. Includes a downloadable Windows app.</sub>
 </td>
 <td width="33.3%" valign="top">
