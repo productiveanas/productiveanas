@@ -79,7 +79,11 @@
 | [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network--aware-elearning) | University learning portal that automatically adjusts video and image quality so students can keep studying on slow 2G/3G networks | 🌐 Open Source |
 | **ZenithTwin** | Walk-up bank branch kiosk prototype that speaks 5 languages and scans physical bills/IDs to reactivate dormant accounts quickly | 🧪 In Testing (Private) |
 | **PetroGuard &amp; StratumOps** | Industrial pipeline leak-location and crude-reconciliation prototypes built with standard oil &amp; gas control room layouts | 🧪 R&amp;D Prototype (Private) |
-| **SentinelFIU, LedgerCore &amp; AegisSIEM** | Financial crime investigation, bank settlement, and security alert prototypes built for internal systems testing | 🧪 R&amp;D Prototype (Private) |
+| [**NetPulse**](https://github.com/productiveanas/netpulse) | High-throughput Go gRPC/HTTP event ingestion with explicit `429` backpressure, Redis/WAL durability, Prometheus &amp; Terraform | 🌐 Open Source |
+| [**TriageCore AI**](https://github.com/productiveanas/triagecore-ai) | Policy verification &amp; hybrid RAG workbench catching conflicting revisions, refusing ungrounded questions, with SHA-256 audit log | 🌐 Open Source |
+| [**LedgerCore**](https://github.com/productiveanas/ledgercore) | Java 21 / Spring Boot 3 double-entry settlement engine with deadlock-free locking, idempotency &amp; ISO 20022 `pacs.008` XML export | 🌐 Open Source |
+| [**SensorGuard**](https://github.com/productiveanas/sensorguard) | Streaming IoT reliability &amp; biosurveillance engine with Pandera contracts, freeze detection, DuckDB Geohash-5 &amp; Cochran/ANOVA stats | 🌐 Open Source |
+| **SentinelFIU &amp; AegisSIEM** | Financial crime investigation and security alert prototypes built for internal systems testing | 🧪 R&amp;D Prototype (Private) |
 
 </details>
 
@@ -87,7 +91,7 @@
 
 <div align="center">
 <!-- AUTO-ACTIVITY:START -->
-<sub>🔄 Auto-synced public repositories (2026-12-20): [`blueink`](https://github.com/productiveanas/blueink) · [`network--aware-elearning`](https://github.com/productiveanas/network--aware-elearning) · [`MedRoute-Prototype`](https://github.com/productiveanas/MedRoute-Prototype) · Full portfolio: [anas.redlineseal.com](https://anas.redlineseal.com)</sub>
+<sub>🔄 Auto-synced public repositories (2026-12-20): [`netpulse`](https://github.com/productiveanas/netpulse) · [`triagecore-ai`](https://github.com/productiveanas/triagecore-ai) · [`ledgercore`](https://github.com/productiveanas/ledgercore) · [`sensorguard`](https://github.com/productiveanas/sensorguard) · [`blueink`](https://github.com/productiveanas/blueink) · [`MedRoute-Prototype`](https://github.com/productiveanas/MedRoute-Prototype) · [`network--aware-elearning`](https://github.com/productiveanas/network--aware-elearning) · Full portfolio: [anas.redlineseal.com](https://anas.redlineseal.com)</sub>
 <!-- AUTO-ACTIVITY:END -->
 </div>
 
