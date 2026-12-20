@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://anas.redlineseal.com">
-  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/header-banner.svg" width="100%" alt="Anas — Software, Distributed Systems & Applied AI Engineer"/>
+  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/header-banner.svg" width="100%" alt="Productive Anas — Software, Distributed Systems & Applied AI Engineer"/>
 </a>
 
 <br/>
@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://anas.redlineseal.com"><img src="https://img.shields.io/badge/Portfolio-anas.redlineseal.com-6366F1?style=for-the-badge&labelColor=0B0F19" alt="Portfolio"/></a>
   <a href="https://redlineseal.com"><img src="https://img.shields.io/badge/RedlineSeal-LIVE-10B981?style=for-the-badge&labelColor=0B0F19" alt="RedlineSeal Live"/></a>
-  <a href="mailto:admin@redlineseal.com"><img src="https://img.shields.io/badge/Contact-admin%40redlineseal.com-334155?style=for-the-badge&labelColor=0B0F19" alt="Email"/></a>
+  <a href="mailto:productiveanas@gmail.com"><img src="https://img.shields.io/badge/Contact-productiveanas%40gmail.com-334155?style=for-the-badge&labelColor=0B0F19" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=productiveanas&style=for-the-badge&color=334155&label=VIEWS&labelColor=0B0F19" alt="Profile Views"/>
 </p>
 
@@ -25,13 +25,13 @@
 
 ```json
 {
-  "name": "Anas (Bello Abdulmujeeb Damilola)",
+  "name": "Productive Anas",
   "role": "Software, Distributed Systems & Applied AI Engineer",
   "location": "Lagos, Nigeria · Open to Relocation & Remote Worldwide",
   "languages": ["Rust", "Go", "Java", "Python", "TypeScript", "SQL"],
   "focus": "Building fast, reliable software that solves real everyday problems",
   "portfolio": "https://anas.redlineseal.com",
-  "contact": "admin@redlineseal.com"
+  "contact": "productiveanas@gmail.com"
 }
 ```
 
@@ -43,7 +43,7 @@
 <tr>
 <td width="33.3%" valign="top">
 <a href="https://redlineseal.com">
-  <img src="https://anas.redlineseal.com/portfolio/rs-explore-desktop.png" width="100%" alt="RedlineSeal Platform"/>
+  <img src="https://anas.redlineseal.com/portfolio/covers/redlineseal.png" width="100%" alt="RedlineSeal Platform"/>
 </a>
 <br/><br/>
 <strong><a href="https://redlineseal.com">RedlineSeal</a></strong> &nbsp;<code>Live</code><br/>
@@ -51,15 +51,15 @@
 </td>
 <td width="33.3%" valign="top">
 <a href="https://github.com/productiveanas/blueink">
-  <img src="https://anas.redlineseal.com/portfolio/previews/blueink-desktop.png" width="100%" alt="BlueInk Local Personal Cloud"/>
+  <img src="https://raw.githubusercontent.com/productiveanas/blueink/main/assets/cover.png" width="100%" alt="BlueInk Local Personal Cloud"/>
 </a>
 <br/><br/>
-<strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>v0.2 Beta · Windows App</code><br/>
-<sub>Access your PC files, send files from your phone, and share your clipboard over Wi-Fi with no cloud storage fees. Includes a downloadable Windows app.</sub>
+<strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>v0.4.0 · Multi-OS</code><br/>
+<sub>Access your PC files, send files from your phone, and share your clipboard over encrypted Wi-Fi (TLS 1.3) with zero cloud fees. Downloadable Windows, Linux &amp; macOS binaries.</sub>
 </td>
 <td width="33.3%" valign="top">
 <a href="https://github.com/productiveanas/MedRoute-Prototype">
-  <img src="https://anas.redlineseal.com/portfolio/previews/medroute-cockpit.png" width="100%" alt="MedRoute Emergency Dispatch"/>
+  <img src="https://anas.redlineseal.com/portfolio/covers/medroute.png" width="100%" alt="MedRoute Emergency Dispatch"/>
 </a>
 <br/><br/>
 <strong><a href="https://github.com/productiveanas/MedRoute-Prototype">MedRoute</a></strong> &nbsp;<code>Co-Founder · In Testing</code><br/>
@@ -160,5 +160,5 @@
 <br/>
 
 <a href="https://anas.redlineseal.com">
-  <img width="100%" src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/footer-banner.svg" alt="Anas Footer Banner"/>
+  <img width="100%" src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/footer-banner.svg" alt="Productive Anas Footer Banner"/>
 </a>

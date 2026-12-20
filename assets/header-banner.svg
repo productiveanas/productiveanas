@@ -33,8 +33,8 @@
     <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
   </circle>
   <text x="92" y="52" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">ANAS.REDLINESEAL.COM · LIVE</text>
-  <text x="60" y="122" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="46" font-weight="800" letter-spacing="-0.03em">Anas</text>
-  <text x="184" y="122" fill="#818CF8" font-family="Georgia, serif" font-style="italic" font-size="44" font-weight="400">Bello Abdulmujeeb Damilola</text>
-  <text x="60" y="160" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Software, Distributed Systems &amp; Applied AI Engineer  ·  Founder of RedlineSeal  ·  Remote Worldwide</text>
+  <text x="60" y="122" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="46" font-weight="800" letter-spacing="-0.03em">Productive</text>
+  <text x="310" y="122" fill="#818CF8" font-family="Georgia, serif" font-style="italic" font-size="46" font-weight="400">Anas</text>
+  <text x="60" y="160" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Software, Distributed Systems &amp; Applied AI Engineer  ·  Building RedlineSeal  ·  Remote Worldwide</text>
   <rect x="60" y="192" width="1080" height="1.5" fill="url(#accentLine)"/>
 </svg>
