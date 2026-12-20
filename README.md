@@ -87,14 +87,6 @@
 
 </details>
 
-<br/>
-
-<div align="center">
-<!-- AUTO-ACTIVITY:START -->
-<sub>🔄 Auto-synced public repositories (2026-12-20): [`netpulse`](https://github.com/productiveanas/netpulse) · [`triagecore-ai`](https://github.com/productiveanas/triagecore-ai) · [`ledgercore`](https://github.com/productiveanas/ledgercore) · [`sensorguard`](https://github.com/productiveanas/sensorguard) · [`blueink`](https://github.com/productiveanas/blueink) · [`MedRoute-Prototype`](https://github.com/productiveanas/MedRoute-Prototype) · [`network--aware-elearning`](https://github.com/productiveanas/network--aware-elearning) · Full portfolio: [anas.redlineseal.com](https://anas.redlineseal.com)</sub>
-<!-- AUTO-ACTIVITY:END -->
-</div>
-
 <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/divider.svg" width="100%" alt=""/>
 
 ### Core Stack

@@ -21,9 +21,10 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          github_token: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+          github_token: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#00ff41
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#10b981
 
       - name: Push snake SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
