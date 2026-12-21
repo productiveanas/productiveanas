@@ -1,11 +1,10 @@
-<svg width="1200" height="12" viewBox="0 0 1200 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="12" viewBox="0 0 1200 12" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
   <defs>
     <linearGradient id="hair" x1="0" y1="6" x2="1200" y2="6" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#6366F1" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.55"/>
-      <stop offset="78%" stop-color="#10B981" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#1E293B" stop-opacity="1"/>
+      <stop offset="90%" stop-color="#1E293B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <rect x="0" y="5.5" width="1200" height="1" fill="url(#hair)"/>
