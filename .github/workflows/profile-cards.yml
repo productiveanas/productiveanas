@@ -8,7 +8,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-profile-summary-cards
+    name: generate-github-profile-svgs
     permissions:
       contents: write
 
@@ -18,42 +18,37 @@ jobs:
         with:
           node-version: "22"
 
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: "main"
-          TIME_ZONE: "Africa/Lagos"
-          THEME: "github_dark"
-          ANIMATION: ""
-          AUTO_PUSH: false
-
-      - name: Generate self-hosted Streak Stats SVG (zero third-party downtime)
+      - name: Generate self-hosted Activity Overview & Streak Stats SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
           EXCLUDE_SUNDAY: "true"
         run: |
-          node scripts/generate_streak_svg.mjs
-          if [ ! -s assets/streak.svg ] || ! head -n 1 assets/streak.svg | grep -q '^<svg' || ! tail -n 2 assets/streak.svg | grep -q '</svg>'; then
-            echo "Invalid assets/streak.svg — aborting commit"
+          node scripts/generate_profile_svgs.mjs
+          for f in assets/streak.svg assets/activity-overview.svg; do
+            if [ ! -s "$f" ] || [ "$(wc -c < "$f")" -lt 800 ]; then
+              echo "Invalid or tiny $f — aborting commit"
+              exit 1
+            fi
+            if ! head -n 1 "$f" | grep -q '^<svg' || ! tail -n 2 "$f" | grep -q '</svg>'; then
+              echo "Malformed SVG envelope in $f — aborting commit"
+              exit 1
+            fi
+          done
+          STREAK_TOTAL=$(grep -oE 'data-total-contributions="[0-9]+"' assets/streak.svg | head -n 1)
+          OVERVIEW_TOTAL=$(grep -oE 'data-total-contributions="[0-9]+"' assets/activity-overview.svg | head -n 1)
+          if [ -z "$STREAK_TOTAL" ] || [ "$STREAK_TOTAL" != "$OVERVIEW_TOTAL" ]; then
+            echo "Contribution total mismatch: streak=$STREAK_TOTAL overview=$OVERVIEW_TOTAL — aborting commit"
             exit 1
           fi
+          echo "Verified matching totals: $STREAK_TOTAL"
 
-      - name: Fallback for cards needing read:user scope & push all 5 SVGs + streak.svg
+      - name: Commit updated self-hosted SVGs
         run: |
-          mkdir -p profile-summary-card-output/github_dark
-          if [ ! -s profile-summary-card-output/github_dark/0-profile-details.svg ]; then
-            curl -fsSL "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=${{ github.repository_owner }}&theme=github_dark" -o profile-summary-card-output/github_dark/0-profile-details.svg
-          fi
-          if [ ! -s profile-summary-card-output/github_dark/3-stats.svg ]; then
-            curl -fsSL "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=${{ github.repository_owner }}&theme=github_dark" -o profile-summary-card-output/github_dark/3-stats.svg
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output assets/streak.svg
+          git add assets/streak.svg assets/activity-overview.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(stats): update all 5 GitHub profile summary cards and streak.svg"
+            git commit -m "update"
             git push
           fi

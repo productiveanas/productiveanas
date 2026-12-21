@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="40" viewBox="0 0 760 40" role="img" aria-label="Software, Distributed Systems &amp; Applied AI Engineer — Building useful web, mobile &amp; offline-first tools — Rust, Go, Java, Python, TypeScript, PostgreSQL">
+  <defs>
+    <style>
+      .line {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 16.5px;
+        font-weight: 500;
+        fill: #818CF8;
+        text-anchor: middle;
+        dominant-baseline: middle;
+        opacity: 0;
+        animation: cycle 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .l1 { animation-delay: 0s; }
+      .l2 { animation-delay: 4s; }
+      .l3 { animation-delay: 8s; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(5px); }
+        5% { opacity: 1; transform: translateY(0px); }
+        27% { opacity: 1; transform: translateY(0px); }
+        32% { opacity: 0; transform: translateY(-5px); }
+        100% { opacity: 0; transform: translateY(-5px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .line { animation: none; transform: none; }
+        .l1 { opacity: 1; }
+        .l2, .l3 { opacity: 0; }
+      }
+    </style>
+  </defs>
+  <text x="380" y="21" class="line l1">Software, Distributed Systems &amp; Applied AI Engineer</text>
+  <text x="380" y="21" class="line l2">Building useful web, mobile &amp; offline-first tools</text>
+  <text x="380" y="21" class="line l3">Rust &#8226; Go &#8226; Java &#8226; Python &#8226; TypeScript &#8226; PostgreSQL</text>
+</svg>

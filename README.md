@@ -7,14 +7,13 @@
 <br/>
 
 <a href="https://anas.redlineseal.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=818CF8&center=true&vCenter=true&width=740&lines=Software%2C+Distributed+Systems+%26+Applied+AI+Engineer;Building+useful+web%2C+mobile+%26+offline-first+tools;Rust+%E2%80%A2+Go+%E2%80%A2+Java+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+PostgreSQL" alt="Engineering Focus" />
+  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/tagline.svg" width="760" alt="Software, Distributed Systems &amp; Applied AI Engineer"/>
 </a>
 
 <p align="center">
   <a href="https://anas.redlineseal.com"><img src="https://img.shields.io/badge/Portfolio-anas.redlineseal.com-6366F1?style=for-the-badge&labelColor=0B0F19" alt="Portfolio"/></a>
   <a href="https://redlineseal.com"><img src="https://img.shields.io/badge/RedlineSeal-LIVE-10B981?style=for-the-badge&labelColor=0B0F19" alt="RedlineSeal Live"/></a>
   <a href="mailto:productiveanas@gmail.com"><img src="https://img.shields.io/badge/Contact-productiveanas%40gmail.com-334155?style=for-the-badge&labelColor=0B0F19" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=productiveanas&style=for-the-badge&color=334155&label=VIEWS&labelColor=0B0F19" alt="Profile Views"/>
 </p>
 
 </div>
@@ -99,11 +98,18 @@
 <img src="https://img.shields.io/badge/Java-0B0F19?style=for-the-badge&logo=openjdk&logoColor=F59E0B" alt="Java"/>
 <img src="https://img.shields.io/badge/Python-0B0F19?style=for-the-badge&logo=python&logoColor=60A5FA" alt="Python"/>
 <img src="https://img.shields.io/badge/TypeScript-0B0F19?style=for-the-badge&logo=typescript&logoColor=818CF8" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/SQL_%2F_PostgreSQL-0B0F19?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="SQL / PostgreSQL"/>
+
+<br/>
+
 <img src="https://img.shields.io/badge/React-0B0F19?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
 <img src="https://img.shields.io/badge/React_Native-0B0F19?style=for-the-badge&logo=expo&logoColor=E2E8F0" alt="React Native"/>
-<img src="https://img.shields.io/badge/PostgreSQL-0B0F19?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/FastAPI-0B0F19?style=for-the-badge&logo=fastapi&logoColor=10B981" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Spring_Boot-0B0F19?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Redis-0B0F19?style=for-the-badge&logo=redis&logoColor=EF4444" alt="Redis"/>
 <img src="https://img.shields.io/badge/AWS-0B0F19?style=for-the-badge&logo=awslambda&logoColor=FB923C" alt="AWS"/>
 <img src="https://img.shields.io/badge/Docker-0B0F19?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Docker"/>
+<img src="https://img.shields.io/badge/Terraform-0B0F19?style=for-the-badge&logo=terraform&logoColor=818CF8" alt="Terraform"/>
 
 </div>
 
@@ -113,28 +119,11 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="98%" alt="GitHub Profile Details"/>
+<a href="https://github.com/productiveanas">
+  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/activity-overview.svg" width="96%" alt="GitHub Activity Overview"/>
+</a>
 
-<table>
-<tr>
-<td width="50%" align="center">
-  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="100%" alt="Top Languages by Repo"/>
-</td>
-<td width="50%" align="center">
-  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="100%" alt="Top Languages by Commit"/>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/profile-summary-card-output/github_dark/3-stats.svg" width="100%" alt="GitHub Stats"/>
-</td>
-<td width="50%" align="center">
-  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/profile-summary-card-output/github_dark/4-productive-time.svg" width="100%" alt="Commits by Hour"/>
-</td>
-</tr>
-</table>
-
-<br/>
+<br/><br/>
 
 <a href="https://github.com/productiveanas">
   <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/streak.svg" alt="GitHub Streak"/>
