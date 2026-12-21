@@ -74,6 +74,7 @@
 
 | Project | What It Does | Status |
 | :--- | :--- | :---: |
+| **Purple Thread** | Private voice-first universal operator with Dual-LLM isolation, token-blind ChaCha20-Poly1305 vault, Ed25519 intent binding & Kill Switch | 🔒 Private Flagship |
 | **OLINK / FUTAPay** *(Co-Founder)* | Stops fake university transfer alerts by confirming student dues straight into school accounts with scannable digital receipts | 🧪 In Testing (Private) |
 | **University AI Grading &amp; Result Portal** | Lets lecturers grade exam scripts faster with rubrics and lets students take offline-safe exams and check semester results online | 🔒 Private Build |
 | [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network--aware-elearning) | University learning portal that automatically adjusts video and image quality so students can keep studying on slow 2G/3G networks | 🌐 Open Source |
