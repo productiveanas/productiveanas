@@ -57,11 +57,11 @@
 <sub>Access and share your files across your devices over local Wi-Fi. Windows, Mac, and Linux. Encrypted, offline-first, no cloud fees.</sub>
 </td>
 <td width="33.3%" valign="top">
-<a href="https://github.com/productiveanas/MedRoute-Prototype">
+<a href="https://anas.redlineseal.com">
   <img src="https://anas.redlineseal.com/portfolio/covers/medroute.png" width="100%" alt="MedRoute Emergency Dispatch"/>
 </a>
 <br/><br/>
-<strong><a href="https://github.com/productiveanas/MedRoute-Prototype">MedRoute</a></strong> &nbsp;<code>Co-Founder · In Testing</code><br/>
+<strong><a href="https://anas.redlineseal.com">MedRoute</a></strong> &nbsp;<code>Co-Founder · Private</code><br/>
 <sub>Send emergency patients to the nearest ready hospital — not just the closest door. Speaks 5 languages, works offline.</sub>
 </td>
 </tr>
