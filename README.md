@@ -136,8 +136,8 @@
 
 <br/>
 
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=productiveanas&theme=github-dark-blue&border=1E293B&ring=6366F1&fire=10B981&currStreakLabel=818CF8&background=0B0F19" alt="GitHub Streak"/>
+<a href="https://github.com/productiveanas">
+  <img src="https://raw.githubusercontent.com/productiveanas/productiveanas/main/assets/streak.svg" alt="GitHub Streak"/>
 </a>
 
 <br/><br/>

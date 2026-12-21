@@ -14,6 +14,10 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
@@ -25,7 +29,19 @@ jobs:
           ANIMATION: ""
           AUTO_PUSH: false
 
-      - name: Fallback for cards needing read:user scope & push all 5 SVGs
+      - name: Generate self-hosted Streak Stats SVG (zero third-party downtime)
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          EXCLUDE_SUNDAY: "true"
+        run: |
+          node scripts/generate_streak_svg.mjs
+          if [ ! -s assets/streak.svg ] || ! head -n 1 assets/streak.svg | grep -q '^<svg' || ! tail -n 2 assets/streak.svg | grep -q '</svg>'; then
+            echo "Invalid assets/streak.svg — aborting commit"
+            exit 1
+          fi
+
+      - name: Fallback for cards needing read:user scope & push all 5 SVGs + streak.svg
         run: |
           mkdir -p profile-summary-card-output/github_dark
           if [ ! -s profile-summary-card-output/github_dark/0-profile-details.svg ]; then
@@ -36,8 +52,8 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output
+          git add profile-summary-card-output assets/streak.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(stats): update all 5 GitHub profile summary cards"
+            git commit -m "chore(stats): update all 5 GitHub profile summary cards and streak.svg"
             git push
           fi
