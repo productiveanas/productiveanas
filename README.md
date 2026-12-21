@@ -47,7 +47,7 @@
 </a>
 <br/><br/>
 <strong><a href="https://redlineseal.com">RedlineSeal</a></strong> &nbsp;<code>Live</code><br/>
-<sub>Free global job, scholarship, and grant discovery paired with a Word &amp; LaTeX research editor that checks academic citations against real published papers.</sub>
+<sub>Find verified jobs, scholarships, and grants worldwide — and write research papers with real citations. Free to browse, no login wall.</sub>
 </td>
 <td width="33.3%" valign="top">
 <a href="https://github.com/productiveanas/blueink">
@@ -55,7 +55,7 @@
 </a>
 <br/><br/>
 <strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>v0.4.0 · Multi-OS</code><br/>
-<sub>Access your PC files, send files from your phone, and share your clipboard over encrypted Wi-Fi (TLS 1.3) with zero cloud fees. Downloadable Windows, Linux &amp; macOS binaries.</sub>
+<sub>Access and share your files across your devices over local Wi-Fi. Windows, Mac, and Linux. Encrypted, offline-first, no cloud fees.</sub>
 </td>
 <td width="33.3%" valign="top">
 <a href="https://github.com/productiveanas/MedRoute-Prototype">
@@ -63,7 +63,7 @@
 </a>
 <br/><br/>
 <strong><a href="https://github.com/productiveanas/MedRoute-Prototype">MedRoute</a></strong> &nbsp;<code>Co-Founder · In Testing</code><br/>
-<sub>Emergency hospital routing prototype that understands distress calls in 5 local languages and directs ambulances to hospitals that actually have the right equipment ready.</sub>
+<sub>Send emergency patients to the nearest ready hospital — not just the closest door. Speaks 5 languages, works offline.</sub>
 </td>
 </tr>
 </table>
@@ -74,17 +74,17 @@
 
 | Project | What It Does | Status |
 | :--- | :--- | :---: |
-| **Purple Thread** | Private voice-first universal operator with Dual-LLM isolation, token-blind ChaCha20-Poly1305 vault, Ed25519 intent binding & Kill Switch | 🔒 Private Flagship |
-| **OLINK / FUTAPay** *(Co-Founder)* | Stops fake university transfer alerts by confirming student dues straight into school accounts with scannable digital receipts | 🧪 In Testing (Private) |
-| **University AI Grading &amp; Result Portal** | Lets lecturers grade exam scripts faster with rubrics and lets students take offline-safe exams and check semester results online | 🔒 Private Build |
-| [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network--aware-elearning) | University learning portal that automatically adjusts video and image quality so students can keep studying on slow 2G/3G networks | 🌐 Open Source |
-| **ZenithTwin** | Walk-up bank branch kiosk prototype that speaks 5 languages and scans physical bills/IDs to reactivate dormant accounts quickly | 🧪 In Testing (Private) |
-| **PetroGuard &amp; StratumOps** | Industrial pipeline leak-location and crude-reconciliation prototypes built with standard oil &amp; gas control room layouts | 🧪 R&amp;D Prototype (Private) |
-| [**NetPulse**](https://github.com/productiveanas/netpulse) | High-throughput Go gRPC/HTTP event ingestion with explicit `429` backpressure, Redis/WAL durability, Prometheus &amp; Terraform | 🌐 Open Source |
-| [**TriageCore AI**](https://github.com/productiveanas/triagecore-ai) | Policy verification &amp; hybrid RAG workbench catching conflicting revisions, refusing ungrounded questions, with SHA-256 audit log | 🌐 Open Source |
-| [**LedgerCore**](https://github.com/productiveanas/ledgercore) | Java 21 / Spring Boot 3 double-entry settlement engine with deadlock-free locking, idempotency &amp; ISO 20022 `pacs.008` XML export | 🌐 Open Source |
-| [**SensorGuard**](https://github.com/productiveanas/sensorguard) | Streaming IoT reliability &amp; biosurveillance engine with Pandera contracts, freeze detection, DuckDB Geohash-5 &amp; Cochran/ANOVA stats | 🌐 Open Source |
-| **SentinelFIU &amp; AegisSIEM** | Financial crime investigation and security alert prototypes built for internal systems testing | 🧪 R&amp;D Prototype (Private) |
+| **Purple Thread** | Speak a command and let your private assistant handle apps, cloud tools, and bookings for you — without ever seeing your passwords. | 🔒 Private Flagship |
+| **OLINK / FUTAPay** *(Co-Founder)* | End fake bank alerts and lost paper receipts for school dues. Money goes straight to the school; students get instant verified receipts. | 🧪 In Testing (Private) |
+| **University AI Grading &amp; Result Portal** | Grade university exams faster and publish verified student results online. Protects student answers during Wi-Fi dropouts on web and mobile. | 🔒 Private Build |
+| [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network--aware-elearning) | A university learning platform that stays smooth even on slow 2G/3G campus networks. Adapts video and lessons automatically, works offline. | 🌐 Open Source |
+| **ZenithTwin** | Skip long bank queues. Walk up to a branch kiosk, speak in your own language, scan your ID, and finish routine banking in under 90 seconds. | 🧪 In Testing (Private) |
+| **PetroGuard &amp; StratumOps** | Detect oil pipeline leaks and theft along long corridors in seconds and track oilfield production from one clear engineering workspace. | 🧪 R&amp;D Prototype (Private) |
+| [**NetPulse**](https://github.com/productiveanas/netpulse) | Collect high-volume system logs and metrics without dropping data during traffic spikes. Fast, self-hosted, built for heavy load. | 🌐 Open Source |
+| [**TriageCore AI**](https://github.com/productiveanas/triagecore-ai) | Check company policies and contracts against real sources. Catches conflicting rules, refuses to guess, and keeps a tamper-proof review log. | 🌐 Open Source |
+| [**LedgerCore**](https://github.com/productiveanas/ledgercore) | Move money between accounts with zero double-charges, zero rounding errors, and a permanent audit trail. Built for banks and fintechs. | 🌐 Open Source |
+| [**SensorGuard**](https://github.com/productiveanas/sensorguard) | Spot broken environmental sensors before they trigger false alarms — and alert teams fast when a real outbreak happens. | 🌐 Open Source |
+| **SentinelFIU &amp; AegisSIEM** | Trace suspicious money across bank accounts and digital wallets, and catch cyber intrusions across networks with clear timelines. | 🧪 R&amp;D Prototype (Private) |
 
 </details>
 
