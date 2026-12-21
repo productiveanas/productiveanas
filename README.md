@@ -61,7 +61,7 @@
   <img src="https://anas.redlineseal.com/portfolio/covers/medroute.png" width="100%" alt="MedRoute Emergency Dispatch"/>
 </a>
 <br/><br/>
-<strong><a href="https://anas.redlineseal.com">MedRoute</a></strong> &nbsp;<code>Co-Founder · Private</code><br/>
+<strong><a href="https://anas.redlineseal.com">MedRoute</a></strong> &nbsp;<code>Lead Architect · Private</code><br/>
 <sub>Send emergency patients to the nearest ready hospital — not just the closest door. Speaks 5 languages, works offline.</sub>
 </td>
 </tr>
@@ -74,7 +74,7 @@
 | Project | What It Does | Status |
 | :--- | :--- | :---: |
 | **Purple Thread** | Speak a command and let your private assistant handle apps, cloud tools, and bookings for you — without ever seeing your passwords. | 🔒 Private Flagship |
-| **OLINK / FUTAPay** *(Co-Founder)* | End fake bank alerts and lost paper receipts for school dues. Money goes straight to the school; students get instant verified receipts. | 🧪 In Testing (Private) |
+| **OLINK / FUTAPay** *(Lead Engineer)* | End fake bank alerts and lost paper receipts for school dues. Money goes straight to the school; students get instant verified receipts. | 🧪 In Testing (Private) |
 | **University AI Grading &amp; Result Portal** | Grade university exams faster and publish verified student results online. Protects student answers during Wi-Fi dropouts on web and mobile. | 🔒 Private Build |
 | [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network--aware-elearning) | A university learning platform that stays smooth even on slow 2G/3G campus networks. Adapts video and lessons automatically, works offline. | 🌐 Open Source |
 | **ZenithTwin** | Skip long bank queues. Walk up to a branch kiosk, speak in your own language, scan your ID, and finish routine banking in under 90 seconds. | 🧪 In Testing (Private) |
