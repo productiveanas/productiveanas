@@ -33,7 +33,7 @@
     <path d="M0 17 C-3 24 -10 29 -10 38 A10 10 0 0 0 10 38 C10 31 6 27 4 23 C4 26 2 28 0 28 C-1 24 1 20 0 17 Z" fill="url(#flameGrad)" stroke="#0B0F19" stroke-width="1.8" transform="translate(0, -1)"/>
     <text x="0" y="83" text-anchor="middle" class="num" font-size="28" fill="#818CF8">0</text>
     <text x="0" y="138" text-anchor="middle" class="lbl" fill="#818CF8">Current Streak</text>
-    <text x="0" y="159" text-anchor="middle" class="sub">Dec 24, 2026</text>
+    <text x="0" y="159" text-anchor="middle" class="sub">Dec 25, 2026</text>
     <text x="0" y="177" text-anchor="middle" class="sub" font-size="9.5" opacity="0.72">Sun rest excluded</text>
   </g>
 
