@@ -49,12 +49,12 @@
 <sub>Find verified jobs, scholarships, and grants worldwide — and write research papers with real citations. Free to browse, no login wall.</sub>
 </td>
 <td width="33.3%" valign="top">
-<a href="https://github.com/productiveanas/blueink">
+<a href="https://blueink.redlineseal.com">
   <img src="https://raw.githubusercontent.com/productiveanas/blueink/main/assets/cover.png" width="100%" alt="BlueInk Local Personal Cloud"/>
 </a>
 <br/><br/>
-<strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>v0.4.0 · Multi-OS</code><br/>
-<sub>Access and share your files across your devices over local Wi-Fi. Windows, Mac, and Linux. Encrypted, offline-first, no cloud fees.</sub>
+<strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>v2.1.3 · Desktop · Android · Web</code><br/>
+<sub>Send files, folders, and clipboard text across Windows, Mac, Linux, Android, and any browser. Encrypted, offline-ready, zero cloud fees. <a href="https://blueink.redlineseal.com">Try web app →</a></sub>
 </td>
 <td width="33.3%" valign="top">
 <a href="https://anas.redlineseal.com">
