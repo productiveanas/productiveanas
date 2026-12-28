@@ -53,7 +53,7 @@
   <img src="https://raw.githubusercontent.com/productiveanas/blueink/main/assets/cover.png" width="100%" alt="BlueInk Local Personal Cloud"/>
 </a>
 <br/><br/>
-<strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>v2.1.3 · Desktop · Android · Web</code><br/>
+<strong><a href="https://github.com/productiveanas/blueink">BlueInk</a></strong> &nbsp;<code>v2.2.0 · Desktop · Android · Web</code><br/>
 <sub>Send files, folders, and clipboard text across Windows, Mac, Linux, Android, and any browser. Encrypted, offline-ready, zero cloud fees. <a href="https://blueink.redlineseal.com">Try web app →</a></sub>
 </td>
 <td width="33.3%" valign="top">
