@@ -18,9 +18,25 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Resolve active GitHub token (auto-fallback if PAT expires)
+        id: auth
+        env:
+          SUMMARY_PAT: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+          DEFAULT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ACTIVE_TOKEN="$DEFAULT_TOKEN"
+          if [ -n "$SUMMARY_PAT" ] && curl -sf -H "Authorization: Bearer $SUMMARY_PAT" -H "User-Agent: gh-actions" https://api.github.com/user >/dev/null; then
+            ACTIVE_TOKEN="$SUMMARY_PAT"
+            echo "Using SUMMARY_GITHUB_TOKEN (includes private + public contributions)"
+          else
+            echo "::warning::SUMMARY_GITHUB_TOKEN missing or expired — falling back to GITHUB_TOKEN (public stats only). Refresh SUMMARY_GITHUB_TOKEN to include private repos."
+          fi
+          echo "::add-mask::$ACTIVE_TOKEN"
+          echo "token=$ACTIVE_TOKEN" >> "$GITHUB_OUTPUT"
+
       - name: Generate self-hosted Activity Overview & Streak Stats SVGs
         env:
-          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ steps.auth.outputs.token }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
           EXCLUDE_SUNDAY: "true"
         run: |
