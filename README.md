@@ -76,7 +76,7 @@
 | **Purple Thread** | Speak a command and let your private assistant handle apps, cloud tools, and bookings for you — without ever seeing your passwords. | 🔒 Private Flagship |
 | **OLINK / FUTAPay** *(Lead Engineer)* | End fake bank alerts and lost paper receipts for school dues. Money goes straight to the school; students get instant verified receipts. | 🧪 In Testing (Private) |
 | **University AI Grading &amp; Result Portal** | Grade university exams faster and publish verified student results online. Protects student answers during Wi-Fi dropouts on web and mobile. | 🔒 Private Build |
-| [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network--aware-elearning) | A university learning platform that stays smooth even on slow 2G/3G campus networks. Adapts video and lessons automatically, works offline. | 🌐 Open Source |
+| [**Network-Aware Adaptive LMS**](https://github.com/productiveanas/network-aware-elearning) | A university learning platform that stays smooth even on slow 2G/3G campus networks. Adapts video and lessons automatically, works offline. | 🌐 Open Source |
 | **ZenithTwin** | Skip long bank queues. Walk up to a branch kiosk, speak in your own language, scan your ID, and finish routine banking in under 90 seconds. | 🧪 In Testing (Private) |
 | **PetroGuard &amp; StratumOps** | Detect oil pipeline leaks and theft along long corridors in seconds and track oilfield production from one clear engineering workspace. | 🧪 R&amp;D Prototype (Private) |
 | [**NetPulse**](https://github.com/productiveanas/netpulse) | Collect high-volume system logs and metrics without dropping data during traffic spikes. Fast, self-hosted, built for heavy load. | 🌐 Open Source |
